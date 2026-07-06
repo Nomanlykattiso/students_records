@@ -1,0 +1,1 @@
+_refresh() must call setState() so Flutter rebuilds the widget tree and shows the latest data from the database. The database changes alone do not update the UI automatically.
